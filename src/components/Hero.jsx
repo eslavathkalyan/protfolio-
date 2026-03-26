@@ -126,8 +126,8 @@ export const Hero = () => {
             {[
               { icon: FaGithub, href: 'https://github.com/eslavathkalyan', label: 'GitHub' },
               { icon: FaLinkedin, href: 'https://linkedin.com/in/eslavath-kalyan', label: 'LinkedIn' },
-              { icon: FaEnvelope, href: 'mailto:eslavathkalyan@example.com', label: 'Email' },
-              { icon: FaPhone, href: 'tel:+919876543210', label: 'Phone' }
+              { icon: FaEnvelope, href: 'mailto:eslavathkalyannn@example.com', label: 'Email' },
+              { icon: FaPhone, href: 'tel:+919701150526', label: 'Phone' }
             ].map(({ icon: Icon, href, label }, index) => (
               <motion.a
                 key={label}
